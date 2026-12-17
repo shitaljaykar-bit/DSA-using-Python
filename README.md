@@ -25,3 +25,15 @@ The directory is structured to make navigation easy:
 ├── 🟡 Medium/
 ├── 🔴 Hard/
 └── README.md
+
+<!-- COMMITDSA_START -->
+# DSA Progress
+
+Automatically updated by [CommitDSA](https://github.com/aprshubh/CommitDSA).
+
+## Statistics
+
+| Platform | Total Solved | Easy | Medium | Hard | Rank / Score |
+| --- | --- | --- | --- | --- | --- |
+| [LeetCode](https://leetcode.com/u/Shital_Jaykar/) | 24 | 13 | 8 | 3 | #4,384,266 |
+<!-- COMMITDSA_END -->
